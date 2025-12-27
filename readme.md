@@ -22,7 +22,7 @@ Se tienen 4 casos base de implementación de CQRS:
 - Se ejecutan transacciones de forma directa sobre la base de datos.
 - Se aplican operaciones de lectura inmediatamente después de la escritura dentro de la misma transacción.
 
-## Monolito + DB master/replica (CQRS lógico)
+## Monolito + DB master/replica (CQRS físico)
 
 ![imagen](/images/2.png)
 
@@ -45,3 +45,4 @@ Se tienen 4 casos base de implementación de CQRS:
 - Se capturan los cambios en la base de datos mediante un bus de eventos (CDC).
 - Se transforman y envían esos eventos a servicios de lectura usando mensajería (Kafka, RabbitMQ, etc).
 - Se integran tecnologías distintas para lectura y escritura, manteniendo máxima independencia entre componentes.
+
